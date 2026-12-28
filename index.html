@@ -14,8 +14,11 @@
     :root {
       --bg-dark: #0f111a;
       --bg-card: #181b28;
+      --bg-card-inner: #121520;
       --gold: #d4af37;
       --gold-light: #f3d98b;
+      --whatsapp: #25d366;
+      --whatsapp-dark: #1ebe5d;
       --text-main: #f4f4f6;
       --text-muted: #b0b5c4;
       --border-subtle: rgba(212, 175, 55, 0.25);
@@ -25,6 +28,10 @@
       box-sizing: border-box;
       margin: 0;
       padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
     }
 
     body {
@@ -180,8 +187,8 @@
       font-size: 0.95rem;
     }
 
-    /* About & Contact */
-    .about-box, .contact-box {
+    /* About */
+    .about-box {
       background-color: var(--bg-card);
       border: 1px solid var(--border-subtle);
       border-radius: 10px;
@@ -189,10 +196,154 @@
       text-align: center;
     }
 
-    .about-box p, .contact-box p {
+    .about-box p {
       max-width: 750px;
-      margin: 0 auto 1.25rem;
+      margin: 0 auto;
       color: var(--text-muted);
+    }
+
+    /* Connect With Us Section */
+    .contact-wrapper {
+      background-color: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: 12px;
+      padding: 2.5rem 2rem;
+    }
+
+    .contact-intro {
+      text-align: center;
+      max-width: 680px;
+      margin: 0 auto 2rem;
+      color: var(--text-muted);
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .contact-card {
+      background-color: var(--bg-card-inner);
+      border: 1px solid var(--border-subtle);
+      border-radius: 10px;
+      padding: 1.75rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      text-align: center;
+    }
+
+    .contact-icon {
+      width: 48px;
+      height: 48px;
+      margin: 0 auto 1rem;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background-color: rgba(212, 175, 55, 0.12);
+      border: 1px solid var(--border-subtle);
+      color: var(--gold-light);
+    }
+
+    .contact-icon.wa-icon {
+      background-color: rgba(37, 211, 102, 0.12);
+      border-color: rgba(37, 211, 102, 0.35);
+      color: var(--whatsapp);
+    }
+
+    .contact-card h3 {
+      color: var(--gold-light);
+      font-size: 1.2rem;
+      margin-bottom: 0.4rem;
+    }
+
+    .contact-detail {
+      color: var(--text-main);
+      font-size: 1.05rem;
+      font-weight: 600;
+      margin-bottom: 0.5rem;
+      letter-spacing: 0.4px;
+    }
+
+    .contact-card p {
+      color: var(--text-muted);
+      font-size: 0.92rem;
+      margin-bottom: 1.35rem;
+    }
+
+    .contact-actions {
+      display: flex;
+      flex-direction: column;
+      gap: 0.65rem;
+    }
+
+    .btn-whatsapp {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      background-color: var(--whatsapp);
+      color: #0b141a;
+      padding: 0.8rem 1.4rem;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.95rem;
+      transition: background-color 0.2s, transform 0.2s;
+    }
+
+    .btn-whatsapp:hover {
+      background-color: var(--whatsapp-dark);
+      transform: translateY(-2px);
+    }
+
+    .btn-call {
+      display: inline-block;
+      color: var(--gold-light);
+      text-decoration: none;
+      font-size: 0.9rem;
+      padding: 0.45rem;
+      border: 1px solid var(--border-subtle);
+      border-radius: 6px;
+      transition: border-color 0.2s, color 0.2s;
+    }
+
+    .btn-call:hover {
+      border-color: var(--gold);
+      color: var(--gold);
+    }
+
+    .badge-soon {
+      display: inline-block;
+      padding: 0.65rem 1.2rem;
+      border-radius: 6px;
+      border: 1px dashed var(--border-subtle);
+      color: var(--gold-light);
+      font-size: 0.9rem;
+      font-weight: 600;
+      letter-spacing: 0.4px;
+    }
+
+    .btn-instagram {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+      color: #ffffff;
+      padding: 0.8rem 1.4rem;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.95rem;
+      transition: opacity 0.2s, transform 0.2s;
+    }
+
+    .btn-instagram:hover {
+      opacity: 0.92;
+      transform: translateY(-2px);
     }
 
     footer {
@@ -217,7 +368,7 @@
       <nav>
         <a href="#courses">Courses</a>
         <a href="#about">About</a>
-        <a href="#contact">Contact</a>
+        <a href="#contact">Connect With Us</a>
       </nav>
     </div>
   </header>
@@ -271,14 +422,73 @@
     </div>
   </section>
 
-  <!-- Contact Section -->
+  <!-- Connect With Us Section -->
   <section id="contact">
-    <div class="contact-box">
+    <div class="contact-wrapper">
       <h2 class="section-title">Connect With Us</h2>
-      <p>
-        Have questions about upcoming batches, workshops, or personal consultations? Reach out to start your journey.
+      <p class="contact-intro">
+        Have questions about upcoming batches, workshops, or personal consultations? Message us directly on WhatsApp or follow our community updates.
       </p>
-      <a href="mailto:contact@shivaoccultacademy.com" class="btn-primary">Inquire Now</a>
+
+      <div class="contact-grid">
+        
+        <!-- WhatsApp & Phone Card -->
+        <div class="contact-card">
+          <div>
+            <div class="contact-icon wa-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/>
+              </svg>
+            </div>
+            <h3>WhatsApp &amp; Phone</h3>
+            <!-- UPDATE DISPLAY PHONE NUMBER BELOW -->
+            <div class="contact-detail">+91 98765 43210</div>
+            <p>Tap below to start a direct WhatsApp chat for course inquiries and batch schedules.</p>
+          </div>
+
+          <div class="contact-actions">
+            <!-- UPDATE 919876543210 WITH YOUR COUNTRY CODE + 10-DIGIT NUMBER (NO + OR SPACES) -->
+            <a
+              href="https://wa.me/919876543210?text=Namaste!%20I%20visited%20Shiva%20Occult%20Academy%20and%20would%20like%20to%20inquire%20about%20your%20courses."
+              target="_blank"
+              rel="noopener"
+              class="btn-whatsapp"
+            >
+              Chat on WhatsApp
+            </a>
+            <!-- UPDATE +919876543210 FOR DIRECT MOBILE CALLING -->
+            <a href="tel:+919876543210" class="btn-call">Call Directly</a>
+          </div>
+        </div>
+
+        <!-- Instagram Card (Ready for Launch) -->
+        <div class="contact-card">
+          <div>
+            <div class="contact-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+              </svg>
+            </div>
+            <h3>Instagram</h3>
+            <div class="contact-detail">@shivaoccultacademy</div>
+            <p>Daily insights on Numerology, Palmistry, remedies, and upcoming workshop announcements.</p>
+          </div>
+
+          <div class="contact-actions">
+            <!-- ACTIVE PLACEHOLDER BADGE UNTIL YOUR INSTAGRAM PAGE IS CREATED -->
+            <span class="badge-soon">Official Page Launching Soon</span>
+
+            <!-- WHEN YOUR INSTAGRAM IS READY, DELETE THE SPAN ABOVE AND UNCOMMENT THE LINK BELOW:
+            <a href="https://www.instagram.com/shivaoccultacademy/" target="_blank" rel="noopener" class="btn-instagram">
+              Follow on Instagram
+            </a>
+            -->
+          </div>
+        </div>
+
+      </div>
     </div>
   </section>
 
