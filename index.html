@@ -320,5 +320,745 @@
       background-color: var(--bg-panel);
       border: 1px solid var(--gold-dim);
       border-radius: 10px;
-      padding: 1.4
+      padding: 1.4rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
 
+    .wing-box.consultation-wing {
+      border-top: 3px solid var(--gold);
+    }
+
+    .wing-box.course-wing {
+      border-top: 3px solid #2b8a9e;
+    }
+
+    .wing-tag {
+      display: inline-block;
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      padding: 0.22rem 0.6rem;
+      border-radius: 4px;
+      margin-bottom: 0.6rem;
+      width: fit-content;
+    }
+
+    .consultation-wing .wing-tag {
+      background-color: rgba(212, 175, 55, 0.15);
+      color: var(--gold-light);
+    }
+
+    .course-wing .wing-tag {
+      background-color: rgba(43, 138, 158, 0.22);
+      color: #8ce0f2;
+    }
+
+    .wing-box h4 {
+      font-size: 1.12rem;
+      color: #ffffff;
+      margin-bottom: 0.75rem;
+      line-height: 1.35;
+    }
+
+    .wing-box ul {
+      list-style: none;
+      margin-bottom: 1.25rem;
+    }
+
+    .wing-box li {
+      color: var(--text-muted);
+      font-size: 0.92rem;
+      margin-bottom: 0.65rem;
+      padding-left: 1.15rem;
+      position: relative;
+    }
+
+    .wing-box li::before {
+      content: "✦";
+      color: var(--gold);
+      position: absolute;
+      left: 0;
+      font-size: 0.78rem;
+      top: 0.12rem;
+    }
+
+    .wing-box li strong {
+      color: var(--text-main);
+    }
+
+    .btn-wing-wa {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.45rem;
+      width: 100%;
+      padding: 0.75rem 1rem;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.9rem;
+      text-align: center;
+      transition: transform 0.2s, background-color 0.2s;
+    }
+
+    .consultation-wing .btn-wing-wa {
+      background-color: var(--gold);
+      color: #09111e;
+    }
+
+    .consultation-wing .btn-wing-wa:hover {
+      background-color: var(--gold-light);
+      transform: translateY(-2px);
+    }
+
+    .course-wing .btn-wing-wa {
+      background-color: transparent;
+      border: 1.5px solid var(--gold);
+      color: var(--gold-light);
+    }
+
+    .course-wing .btn-wing-wa:hover {
+      background-color: rgba(212, 175, 55, 0.14);
+      transform: translateY(-2px);
+    }
+
+    /* Connect Section */
+    .connect-section {
+      margin-top: 4.5rem;
+      background-color: var(--bg-card);
+      border: 1px solid var(--gold-dim);
+      border-radius: 14px;
+      padding: 2.75rem 2rem;
+    }
+
+    .connect-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.5rem;
+      margin-top: 2rem;
+    }
+
+    .connect-card {
+      background-color: var(--bg-panel);
+      border: 1px solid var(--gold-dim);
+      border-radius: 10px;
+      padding: 1.75rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .connect-card h3 {
+      color: var(--gold-light);
+      font-size: 1.2rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .mentor-name {
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: #ffffff;
+      margin-bottom: 0.35rem;
+    }
+
+    .insta-handle-link {
+      display: inline-block;
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: #ffffff;
+      text-decoration: none;
+      margin-bottom: 0.35rem;
+      transition: color 0.2s;
+    }
+
+    .insta-handle-link:hover {
+      color: var(--gold-light);
+    }
+
+    .phone-display {
+      font-size: 1.2rem;
+      font-weight: 700;
+      color: var(--whatsapp);
+      margin-bottom: 0.75rem;
+      letter-spacing: 0.5px;
+    }
+
+    .connect-card p {
+      color: var(--text-muted);
+      font-size: 0.94rem;
+      margin-bottom: 1.25rem;
+    }
+
+    .steps-list {
+      list-style: none;
+      counter-reset: begin-step;
+    }
+
+    .steps-list li {
+      counter-increment: begin-step;
+      position: relative;
+      padding-left: 2.1rem;
+      margin-bottom: 1rem;
+      color: var(--text-muted);
+      font-size: 0.94rem;
+    }
+
+    .steps-list li::before {
+      content: counter(begin-step);
+      position: absolute;
+      left: 0;
+      top: 0.1rem;
+      width: 1.5rem;
+      height: 1.5rem;
+      border-radius: 50%;
+      background-color: rgba(212, 175, 55, 0.18);
+      border: 1px solid var(--gold);
+      color: var(--gold-light);
+      font-size: 0.8rem;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .steps-list li strong {
+      color: var(--text-main);
+    }
+
+    .connect-actions {
+      display: flex;
+      flex-direction: column;
+      gap: 0.65rem;
+    }
+
+    .btn-whatsapp {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      background-color: var(--whatsapp);
+      color: #09111e;
+      padding: 0.82rem 1.3rem;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.95rem;
+      transition: background-color 0.2s, transform 0.2s;
+    }
+
+    .btn-whatsapp:hover {
+      background-color: var(--whatsapp-dark);
+      transform: translateY(-2px);
+    }
+
+    .btn-instagram {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.55rem;
+      background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+      color: #ffffff;
+      padding: 0.82rem 1.3rem;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.95rem;
+      transition: opacity 0.2s, transform 0.2s;
+    }
+
+    .btn-instagram:hover {
+      opacity: 0.92;
+      transform: translateY(-2px);
+    }
+
+    .btn-call {
+      display: inline-block;
+      text-align: center;
+      color: var(--gold-light);
+      text-decoration: none;
+      font-size: 0.9rem;
+      padding: 0.55rem;
+      border: 1px solid var(--gold-dim);
+      border-radius: 6px;
+      transition: border-color 0.2s;
+    }
+
+    .btn-call:hover {
+      border-color: var(--gold);
+    }
+
+    /* Full-Screen Image Lightbox Modal */
+    .lightbox {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background-color: rgba(4, 8, 15, 0.92);
+      z-index: 999;
+      padding: 1.5rem;
+      align-items: center;
+      justify-content: center;
+      cursor: zoom-out;
+    }
+
+    .lightbox.active {
+      display: flex;
+    }
+
+    .lightbox img {
+      max-width: 95vw;
+      max-height: 92vh;
+      border: 2px solid var(--gold);
+      border-radius: 8px;
+      box-shadow: 0 0 40px rgba(0, 0, 0, 0.8);
+    }
+
+    footer {
+      border-top: 1px solid var(--gold-dim);
+      text-align: center;
+      padding: 2rem 1.5rem;
+      color: var(--text-muted);
+      font-size: 0.9rem;
+      margin-top: 3rem;
+    }
+
+    footer a {
+      color: var(--gold-light);
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+
+    /* Responsive Stacking for Tablets & Mobile */
+    @media (max-width: 880px) {
+      .modality-card {
+        grid-template-columns: 1fr;
+        padding: 1.5rem;
+      }
+
+      .modality-poster-wrap {
+        max-width: 420px;
+        margin: 0 auto;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header & Navigation -->
+  <header>
+    <div class="nav-container">
+      <a href="#" class="brand">
+        <img src="favicon.png" alt="Shiva Occult Academy Logo" />
+        <span>Shiva Occult Academy</span>
+      </a>
+      <nav>
+        <a href="#tarot">Tarot</a>
+        <a href="#palmistry">Palmistry</a>
+        <a href="#numerology">Vedic Numerology</a>
+        <a href="#astrology">Modern Astrology</a>
+        <a href="#contact">Connect With Us</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-inner">
+      <span class="hero-badge">Consultations &bull; Professional Certifications</span>
+      <h1>Master Ancient Wisdom &amp; Receive Accurate Life Guidance at <span>Shiva Occult Academy</span></h1>
+      <p class="hero-sub">
+        Led by <strong>Dr. Ketan Thakkar (Ketankumar)</strong>, Shiva Occult Academy serves seekers and aspiring practitioners through two distinct wings: <strong>1-on-1 Personal Predictions &amp; Consultations</strong> and <strong>Structured Professional Certification Courses</strong> across four core occult sciences.
+      </p>
+      <div class="hero-cta-group">
+        <a href="#programs" class="btn-gold">Explore Four Occult Sciences</a>
+        <a
+          href="https://wa.me/916356763032?text=Namaste%20Dr.%20Ketan%20Thakkar!%20I%20visited%20Shiva%20Occult%20Academy%20and%20would%20like%20to%20inquire."
+          target="_blank"
+          rel="noopener"
+          class="btn-outline-gold"
+        >
+          Message on WhatsApp (+91 6356763032)
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Four Core Occult Sciences Showcase -->
+  <main id="programs">
+    <div class="section-header">
+      <h2>Four Core Occult Sciences</h2>
+      <p>Click any reference chart to inspect it full-screen, or choose between a 1-on-1 personal consultation and professional certification training.</p>
+    </div>
+
+    <div class="modality-list">
+
+      <!-- 1. Intuitive Tarot Card Reading -->
+      <article class="modality-card" id="tarot">
+        <div class="modality-poster-wrap" onclick="openLightbox('tarot.png', 'Intuitive Tarot Reading Reference Chart')">
+          <img src="tarot.png" alt="Shiva Occult Academy - Intuitive Tarot Reading Poster" />
+          <div class="poster-hint">Click poster to view full chart</div>
+        </div>
+
+        <div class="modality-content">
+          <div>
+            <span class="modality-number">Modality 01</span>
+            <h3 class="modality-title">Intuitive Tarot Card Reading</h3>
+          </div>
+
+          <div class="about-modality">
+            <h4>About This Modality</h4>
+            <p>
+              Tarot and Oracle systems act as a mirror to your subconscious energy and immediate life path. By combining the classical symbolism of the <strong>78-card Rider-Waite deck</strong>, the mindfulness depth of <strong>Osho Zen Tarot</strong>, and direct spiritual messages from <strong>Angel Oracle Cards</strong>, this modality uncovers hidden blocks and actionable next steps.
+            </p>
+          </div>
+
+          <div class="wings-grid">
+            <!-- Consultation Wing -->
+            <div class="wing-box consultation-wing">
+              <div>
+                <span class="wing-tag">For Clients</span>
+                <h4>Personal Prediction &amp; Consultation</h4>
+                <ul>
+                  <li><strong>What We Predict:</strong> Immediate clarity on love and relationships, career crossroads, financial decisions, emotional blocks, and upcoming short-to-medium-term life shifts.</li>
+                  <li><strong>How Your Session Works:</strong> Customized spreads using Rider-Waite, Osho Zen, and Angel Oracle decks tailored to your exact questions, giving you clear, practical guidance rather than vague generalities.</li>
+                </ul>
+              </div>
+              <a
+                href="https://wa.me/916356763032?text=Namaste!%20I%20would%20like%20to%20book%20a%20Personal%20Tarot%20Reading%20Session%20at%20Shiva%20Occult%20Academy."
+                target="_blank"
+                rel="noopener"
+                class="btn-wing-wa"
+              >
+                Book a Personal Tarot Reading Session
+              </a>
+            </div>
+
+            <!-- Course Wing -->
+            <div class="wing-box course-wing">
+              <div>
+                <span class="wing-tag">For Students</span>
+                <h4>How to Read Tarot: Intuitive Tarot Reading &amp; Certification Master Class</h4>
+                <ul>
+                  <li><strong>What You Will Learn:</strong> Complete mastery of all 78 Rider-Waite cards (Major &amp; Minor Arcana), Osho Zen transcendental interpretation, Angel Oracle card spreads, intuitive tuning, ethical client consultation, and live practice readings.</li>
+                </ul>
+              </div>
+              <a
+                href="https://wa.me/916356763032?text=Namaste!%20I%20want%20to%20enroll%20in%20the%20Tarot%20Certification%20Course%20at%20Shiva%20Occult%20Academy.%20Please%20share%20batch%20details."
+                target="_blank"
+                rel="noopener"
+                class="btn-wing-wa"
+              >
+                Enroll in the Tarot Certification Course
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 2. Palmistry (Hastarekha Shastra) -->
+      <article class="modality-card" id="palmistry">
+        <div class="modality-poster-wrap" onclick="openLightbox('palmistry.png', 'Palmistry - Hastarekha Shastra Reference Chart')">
+          <img src="palmistry.png" alt="Shiva Occult Academy - Palmistry Hastarekha Shastra Poster" />
+          <div class="poster-hint">Click poster to view full chart</div>
+        </div>
+
+        <div class="modality-content">
+          <div>
+            <span class="modality-number">Modality 02</span>
+            <h3 class="modality-title">Palmistry (Hastarekha Shastra)</h3>
+          </div>
+
+          <div class="about-modality">
+            <h4>About This Modality</h4>
+            <p>
+              Palmistry is the sacred science of reading the living blueprint imprinted on your hands. Your palm lines, planetary mounts, and finger phalanges evolve alongside your thoughts and actions—revealing both your innate strengths and the timing of major life milestones.
+            </p>
+          </div>
+
+          <div class="wings-grid">
+            <!-- Consultation Wing -->
+            <div class="wing-box consultation-wing">
+              <div>
+                <span class="wing-tag">For Clients</span>
+                <h4>Personal Prediction &amp; Consultation</h4>
+                <ul>
+                  <li><strong>What We Predict:</strong> Career trajectory, wealth accumulation potential, marriage and partnership harmony, health vitality, mental resilience, and key turning points across different ages of your life.</li>
+                  <li><strong>How Your Session Works:</strong> Detailed analysis of your <strong>Major Lines</strong> (Life, Head, Heart, Fate, Sun, and Bracelets of Life) alongside your <strong>Planetary Mounts</strong> (Jupiter, Saturn, Sun, Mercury, Venus, and Moon) to map past patterns and future opportunities.</li>
+                </ul>
+              </div>
+              <a
+                href="https://wa.me/916356763032?text=Namaste!%20I%20would%20like%20to%20book%20a%20Personal%20Palm%20Reading%20Consultation%20at%20Shiva%20Occult%20Academy."
+                target="_blank"
+                rel="noopener"
+                class="btn-wing-wa"
+              >
+                Book a Personal Palm Reading Consultation
+              </a>
+            </div>
+
+            <!-- Course Wing -->
+            <div class="wing-box course-wing">
+              <div>
+                <span class="wing-tag">For Students</span>
+                <h4>Complete Palmistry (Hastarekha Shastra) Practitioner Course</h4>
+                <ul>
+                  <li><strong>What You Will Learn:</strong> Hand shapes and elemental types, fingertip ridge patterns (whorl, loop, arch), reading all major and minor lines, evaluating planetary mounts, age-timing calculations on the palm, and practical case-study analysis.</li>
+                </ul>
+              </div>
+              <a
+                href="https://wa.me/916356763032?text=Namaste!%20I%20want%20to%20enroll%20in%20the%20Palmistry%20Certification%20Course%20at%20Shiva%20Occult%20Academy.%20Please%20share%20batch%20details."
+                target="_blank"
+                rel="noopener"
+                class="btn-wing-wa"
+              >
+                Enroll in the Palmistry Certification Course
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 3. Vedic Numerology (Anka Jyotish) -->
+      <article class="modality-card" id="numerology">
+        <div class="modality-poster-wrap" onclick="openLightbox('numerology.png', 'Vedic Numerology - Dasha System Reference Chart')">
+          <img src="numerology.png" alt="Shiva Occult Academy - Vedic Numerology Dasha System Poster" />
+          <div class="poster-hint">Click poster to view full chart</div>
+        </div>
+
+        <div class="modality-content">
+          <div>
+            <span class="modality-number">Modality 03</span>
+            <h3 class="modality-title">Vedic Numerology (Anka Jyotish)</h3>
+          </div>
+
+          <div class="about-modality">
+            <h4>About This Modality</h4>
+            <p>
+              Rooted in ancient Indian mathematical traditions, Vedic Numerology decodes the planetary vibrations of Numbers <strong>1 through 9</strong> (Sun, Moon, Jupiter, Rahu, Mercury, Venus, Ketu, Saturn, and Mars) from your date of birth and name. By tracking multi-layered Dasha cycles, it pinpoints exact windows of opportunity and caution.
+            </p>
+          </div>
+
+          <div class="wings-grid">
+            <!-- Consultation Wing -->
+            <div class="wing-box consultation-wing">
+              <div>
+                <span class="wing-tag">For Clients</span>
+                <h4>Personal Prediction &amp; Consultation</h4>
+                <ul>
+                  <li><strong>What We Predict:</strong> Year-by-year and period-by-period guidance across <strong>Marriage, Childbirth, Career, Professions, Health, Litigation, and Finance</strong>, plus personalized name and mobile/business number alignment.</li>
+                  <li><strong>How Your Session Works:</strong> Calculation of your core numbers alongside your active <strong>Mahadasha (Major Period), Antar Dasha (Sub Period), and Pratyantar Dasha (Inter Period)</strong> to determine favorable dates and remedies.</li>
+                </ul>
+              </div>
+              <a
+                href="https://wa.me/916356763032?text=Namaste!%20I%20would%20like%20to%20book%20a%20Vedic%20Numerology%20Consultation%20at%20Shiva%20Occult%20Academy."
+                target="_blank"
+                rel="noopener"
+                class="btn-wing-wa"
+              >
+                Book a Vedic Numerology Consultation
+              </a>
+            </div>
+
+            <!-- Course Wing -->
+            <div class="wing-box course-wing">
+              <div>
+                <span class="wing-tag">For Students</span>
+                <h4>Vedic Numerology &amp; Dasha Prediction Mastery Course</h4>
+                <ul>
+                  <li><strong>What You Will Learn:</strong> Planetary traits of Numbers 1–9, Psychic and Destiny number calculations, Vedic grids, computing Mahadasha, Antar Dasha, and Pratyantar Dasha timelines, partner compatibility, and practical predictive techniques.</li>
+                </ul>
+              </div>
+              <a
+                href="https://wa.me/916356763032?text=Namaste!%20I%20want%20to%20enroll%20in%20the%20Vedic%20Numerology%20Course%20at%20Shiva%20Occult%20Academy.%20Please%20share%20batch%20details."
+                target="_blank"
+                rel="noopener"
+                class="btn-wing-wa"
+              >
+                Enroll in the Vedic Numerology Course
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 4. Modern Astrology (The 12 Rashis) -->
+      <article class="modality-card" id="astrology">
+        <div class="modality-poster-wrap" onclick="openLightbox('astrology.png', 'Modern Astrology - The 12 Rashis Reference Chart')">
+          <img src="astrology.png" alt="Shiva Occult Academy - Modern Astrology 12 Rashis Poster" />
+          <div class="poster-hint">Click poster to view full chart</div>
+        </div>
+
+        <div class="modality-content">
+          <div>
+            <span class="modality-number">Modality 04</span>
+            <h3 class="modality-title">Modern Astrology (The 12 Rashis)</h3>
+          </div>
+
+          <div class="about-modality">
+            <h4>About This Modality</h4>
+            <p>
+              Modern Astrology bridges classical celestial wisdom with contemporary psychological and practical life guidance. Through the <strong>12 Rashis (Zodiac Signs)</strong>, their four elements (Fire, Earth, Air, Water), and planetary rulerships, it offers a clear roadmap of your personality, purpose, and current planetary transits.
+            </p>
+          </div>
+
+          <div class="wings-grid">
+            <!-- Consultation Wing -->
+            <div class="wing-box consultation-wing">
+              <div>
+                <span class="wing-tag">For Clients</span>
+                <h4>Personal Prediction &amp; Consultation</h4>
+                <ul>
+                  <li><strong>What We Predict:</strong> Life purpose, career alignment, relationship dynamics, financial growth cycles, emotional patterns, and strategic timing for major personal or professional launches.</li>
+                  <li><strong>How Your Session Works:</strong> Comprehensive natal chart and current transit analysis across the 12 Rashis and houses, translating complex planetary alignments into clear, actionable life decisions.</li>
+                </ul>
+              </div>
+              <a
+                href="https://wa.me/916356763032?text=Namaste!%20I%20would%20like%20to%20book%20a%20Modern%20Astrology%20Consultation%20at%20Shiva%20Occult%20Academy."
+                target="_blank"
+                rel="noopener"
+                class="btn-wing-wa"
+              >
+                Book a Modern Astrology Consultation
+              </a>
+            </div>
+
+            <!-- Course Wing -->
+            <div class="wing-box course-wing">
+              <div>
+                <span class="wing-tag">For Students</span>
+                <h4>Foundations &amp; Predictive Practice of Modern Astrology</h4>
+                <ul>
+                  <li><strong>What You Will Learn:</strong> Deep understanding of all 12 Rashis (Mesha to Meena), elemental balance, planetary lords and aspects, house significations, transit reading, and structured chart interpretation for modern clients.</li>
+                </ul>
+              </div>
+              <a
+                href="https://wa.me/916356763032?text=Namaste!%20I%20want%20to%20enroll%20in%20the%20Modern%20Astrology%20Course%20at%20Shiva%20Occult%20Academy.%20Please%20share%20batch%20details."
+                target="_blank"
+                rel="noopener"
+                class="btn-wing-wa"
+              >
+                Enroll in the Modern Astrology Course
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+
+    </div>
+
+    <!-- Connect With Shiva Occult Academy -->
+    <section class="connect-section" id="contact">
+      <div class="section-header" style="margin-bottom: 1rem;">
+        <h2>Connect With Shiva Occult Academy</h2>
+        <p>Direct guidance and structured certification training under one roof</p>
+      </div>
+
+      <div class="connect-grid">
+        <!-- Direct Call & WhatsApp Card -->
+        <div class="connect-card">
+          <div>
+            <h3>Mentor &amp; Direct Booking</h3>
+            <div class="mentor-name">Dr. Ketan Thakkar (Ketankumar)</div>
+            <div class="phone-display">+91 6356763032</div>
+            <p>Direct Call &amp; WhatsApp Registration / Booking for personal consultations and upcoming certification batches.</p>
+          </div>
+          <div class="connect-actions">
+            <a
+              href="https://wa.me/916356763032?text=Namaste%20Dr.%20Ketan%20Thakkar!%20I%20would%20like%20to%20connect%20regarding%20Shiva%20Occult%20Academy."
+              target="_blank"
+              rel="noopener"
+              class="btn-whatsapp"
+            >
+              Chat on WhatsApp
+            </a>
+            <a href="tel:+916356763032" class="btn-call">Call Directly: +91 6356763032</a>
+          </div>
+        </div>
+
+        <!-- Two Ways to Begin Card -->
+        <div class="connect-card">
+          <div>
+            <h3>Two Ways to Begin</h3>
+            <ul class="steps-list">
+              <li>
+                <strong>For Personal Predictions:</strong> Share your birth details or question on WhatsApp to schedule your 1-on-1 consultation.
+              </li>
+              <li>
+                <strong>For Learning &amp; Certification:</strong> Message us with the course name (<em>Tarot, Palmistry, Vedic Numerology,</em> or <em>Modern Astrology</em>) to receive the upcoming batch schedule and syllabus.
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Instagram Community Card (Live Link) -->
+        <div class="connect-card">
+          <div>
+            <h3>Instagram Community</h3>
+            <a
+              href="https://www.instagram.com/shivaoccultacademy?dmpr=MThldWRkenV3cnBjeA=="
+              target="_blank"
+              rel="noopener"
+              class="insta-handle-link"
+            >
+              @shivaoccultacademy
+            </a>
+            <p>Follow daily insights on Tarot, Palmistry, Vedic Numerology, Modern Astrology, and live workshop announcements.</p>
+          </div>
+          <div class="connect-actions">
+            <a
+              href="https://www.instagram.com/shivaoccultacademy?dmpr=MThldWRkenV3cnBjeA=="
+              target="_blank"
+              rel="noopener"
+              class="btn-instagram"
+            >
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+              </svg>
+              Follow on Instagram
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Full-Screen Poster Lightbox -->
+  <div class="lightbox" id="lightbox" onclick="closeLightbox()">
+    <img id="lightbox-img" src="" alt="Full Size Reference Poster" />
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    &copy; 2026 Shiva Occult Academy &bull; Guided by Dr. Ketan Thakkar (Ketankumar) &bull;
+    <a href="https://www.instagram.com/shivaoccultacademy?dmpr=MThldWRkenV3cnBjeA==" target="_blank" rel="noopener">Instagram</a>
+  </footer>
+
+  <script>
+    function openLightbox(src, altText) {
+      const lightbox = document.getElementById('lightbox');
+      const img = document.getElementById('lightbox-img');
+      img.src = src;
+      img.alt = altText;
+      lightbox.classList.add('active');
+    }
+
+    function closeLightbox() {
+      document.getElementById('lightbox').classList.remove('active');
+    }
+
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape') {
+        closeLightbox();
+      }
+    });
+  </script>
+
+</body>
+</html>
